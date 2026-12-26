@@ -1,0 +1,7 @@
+# Preserve exact bytes for reproducible SHA-256 checks on every platform.
+* -text
+*.blend binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.zip binary
