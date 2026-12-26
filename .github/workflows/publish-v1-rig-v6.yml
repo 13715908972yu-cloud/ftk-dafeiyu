@@ -1,0 +1,36 @@
+name: Publish Neuro-sama Fan Model v1.0 (Rig v6)
+
+on:
+  push:
+    paths:
+      - models/.publish-v6-ready
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout release candidates
+        uses: actions/checkout@v4
+      - name: Assemble and verify v6 byte-for-byte
+        shell: bash
+        run: |
+          set -euo pipefail
+          parts=(models/Neuro-sama_Fan_Rig_v6.blend.part-*)
+          if [ "${#parts[@]}" -ne 6 ]; then echo "Expected 6 v6 chunks, got ${#parts[@]}"; exit 1; fi
+          cat "${parts[@]}" > models/Neuro-sama_Fan_Rig_v6.blend
+          echo '798a850f6be6369472c980f5f554cdcb707031a2a22901789431db1192ee0e35  models/Neuro-sama_Fan_Rig_v6.blend' | sha256sum --check --strict
+          test "$(stat -c %s models/Neuro-sama_Fan_Rig_v6.blend)" = "40859355"
+          rm models/*.blend.part-* models/.publish-v6-ready .github/workflows/assemble-r45-release.yml
+          find . -type f ! -path './.git/*' ! -name SHA256SUMS.txt -printf '%P\0' | sort -z | xargs -0 sha256sum > SHA256SUMS.txt
+      - name: Commit verified v1.0 Rig v6 release
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Publish Neuro-sama Fan Model v1.0 (Rig v6)'
+          git push
