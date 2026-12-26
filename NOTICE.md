@@ -37,7 +37,7 @@ No warranties are given. The license does not give you rights to the underlying 
 
 ## Suggested credit for a re-share
 
-> “Neuro-sama Fan Model v1.0 · Rig v6 (R62)” — an unofficial, non-commercial fan model by the repository contributors. Neuro-sama © Vedal987; original character design by Anny (@annytf). Original repository: https://github.com/13715908972yu-cloud/neuro-sama-fan-3d-model. Licensed CC BY-NC-SA 4.0. Changes made: [describe your changes]. If you reuse the public v6 file, note that its third-party reference art was removed before publication; if you reuse R45, note which legacy files you modified.
+> “Neuro-sama Fan Model v1.0 · Rig v6 (R62)” — an unofficial, non-commercial fan model by the repository contributors. Neuro-sama © Vedal987; original character design by Anny (@annytf). Original repository: https://github.com/13715908972yu-cloud/ftk-dafeiyu. Licensed CC BY-NC-SA 4.0. Changes made: [describe your changes]. If you reuse the public v6 file, note that its third-party reference art was removed before publication; if you reuse R45, note which legacy files you modified.
 
 ## Removal and corrections
 

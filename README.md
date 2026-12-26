@@ -1,4 +1,4 @@
-# Neuro-sama Fan Model v1.0 · Rig v6
+# ftk的大肥鱼 · Neuro-sama Fan Model v1.0 · Rig v6
 
 > **非官方 · 非商业同人作品 / Unofficial, non-commercial fan work**
 >
